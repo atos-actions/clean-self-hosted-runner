@@ -1,3 +1,11 @@
+## [1.4.47](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.46...v1.4.47) (2026-12-06)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#387](https://github.com/atos-actions/clean-self-hosted-runner/issues/387)) ([b3af64c](https://github.com/atos-actions/clean-self-hosted-runner/commit/b3af64cf84960dabf6a775fbfde12500df057d8f))
+* **deps-dev:** bump the commitlint group with 2 updates ([#386](https://github.com/atos-actions/clean-self-hosted-runner/issues/386)) ([ec3e1af](https://github.com/atos-actions/clean-self-hosted-runner/commit/ec3e1afb320fa0dbd8fa896b5d7423c5187390c2))
+* **deps:** bump the atos-actions group with 3 updates ([#388](https://github.com/atos-actions/clean-self-hosted-runner/issues/388)) ([ff20533](https://github.com/atos-actions/clean-self-hosted-runner/commit/ff205339bc9927cb690b51f734aedae56a8f7054))
+
 ## [1.4.46](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.45...v1.4.46) (2026-11-26)
 
 ### Dependencies and Other Build Updates
