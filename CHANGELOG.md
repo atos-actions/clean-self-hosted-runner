@@ -1,3 +1,11 @@
+## [1.4.48](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.47...v1.4.48) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.9 to 2.6.10 ([#389](https://github.com/atos-actions/clean-self-hosted-runner/issues/389)) ([5d3f819](https://github.com/atos-actions/clean-self-hosted-runner/commit/5d3f819ee48a34ea8c735b65f7e5d25c8a30c5ad))
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.1 ([#390](https://github.com/atos-actions/clean-self-hosted-runner/issues/390)) ([c2d3fcd](https://github.com/atos-actions/clean-self-hosted-runner/commit/c2d3fcdf655d1c6a0a0e66e1cd5899b87b9368a8))
+* **deps:** bump the atos-actions group with 3 updates ([#391](https://github.com/atos-actions/clean-self-hosted-runner/issues/391)) ([2f09ef1](https://github.com/atos-actions/clean-self-hosted-runner/commit/2f09ef174bf767f31098dc296be5ddc460046b46))
+
 ## [1.4.47](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.46...v1.4.47) (2026-12-06)
 
 ### Dependencies and Other Build Updates
