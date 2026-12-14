@@ -1,3 +1,11 @@
+## [1.4.49](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.48...v1.4.49) (2026-12-14)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.3.1 to 2.3.2 ([#393](https://github.com/atos-actions/clean-self-hosted-runner/issues/393)) ([71bc239](https://github.com/atos-actions/clean-self-hosted-runner/commit/71bc2392a95eb9143ade066c5f250eade846a87a))
+* **deps-dev:** bump semantic-release ([#392](https://github.com/atos-actions/clean-self-hosted-runner/issues/392)) ([8e946c8](https://github.com/atos-actions/clean-self-hosted-runner/commit/8e946c85c847aac1c05ea723bf020969b897a893))
+* **deps:** bump the atos-actions group with 3 updates ([#394](https://github.com/atos-actions/clean-self-hosted-runner/issues/394)) ([8faa2b5](https://github.com/atos-actions/clean-self-hosted-runner/commit/8faa2b5a003c2056cc73905e03079337e80ac37a))
+
 ## [1.4.48](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.47...v1.4.48) (2026-12-10)
 
 ### Dependencies and Other Build Updates
