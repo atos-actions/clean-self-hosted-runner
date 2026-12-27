@@ -19,7 +19,7 @@ permissions:
 jobs:
   release:
     name: "▶️ actions"
-    uses: atos-actions/actions/.github/workflows/release.yml@v3.2.29
+    uses: atos-actions/actions/.github/workflows/release.yml@v3.2.30
     permissions:
       contents: write
       packages: write
