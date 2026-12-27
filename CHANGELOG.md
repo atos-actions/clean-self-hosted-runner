@@ -1,3 +1,10 @@
+## [1.4.50](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.49...v1.4.50) (2026-12-27)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.10 to 2.6.11 ([#395](https://github.com/atos-actions/clean-self-hosted-runner/issues/395)) ([7cdf6ca](https://github.com/atos-actions/clean-self-hosted-runner/commit/7cdf6caec396051829db91a22479b90cb172bf2d))
+* **deps:** bump the atos-actions group with 3 updates ([#399](https://github.com/atos-actions/clean-self-hosted-runner/issues/399)) ([5a28471](https://github.com/atos-actions/clean-self-hosted-runner/commit/5a28471bd2199ed8f0ed3f5eff873676e1db34d7))
+
 ## [1.4.49](https://github.com/atos-actions/clean-self-hosted-runner/compare/v1.4.48...v1.4.49) (2026-12-14)
 
 ### Dependencies and Other Build Updates
